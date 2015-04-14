@@ -82,3 +82,39 @@ queue.on('drain', function (data) {
   console.log('data', data);
 });
 ```
+
+# Batch
+```node
+var config = {
+  mongoUri: 'mongodb://localhost:27017/database'
+};
+
+require('mongodb').MongoClient.connect(config.mongoUri, function (err, db) {
+  db.collection('mycollection').count(function (err, count) {
+
+    var clusterBatch = async.clusterBatch(count, {
+      packet: 10000,
+      context: { config: config }
+    }, function (context, next) {
+      require('mongodb').MongoClient.connect(context.config.mongoUri, function (err, db) {
+        db.collection('activities').find({}, {
+          limit: context.meta.packet,
+          skip: context.meta.start
+        }).toArray(function (err, activities) {
+
+          //Tread data activities
+          //console.log(activities);
+
+          db.close();
+          return next();
+        });
+      });
+    });
+
+    clusterBatch.on('progress', function (progress) {
+      console.log(progress);
+    });
+
+  });
+});
+```

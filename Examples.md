@@ -1,6 +1,6 @@
 # Queue
 ```node
-var async = require('../index'),
+var async = require('async-clustering'),
     queue = async.clusterQueue();
 
 // Test 1

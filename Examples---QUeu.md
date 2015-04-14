@@ -71,4 +71,13 @@ queue.push({
 queue.on('progress', function (progress) {
   console.log('progress', progress);
 });
+
+queue.on('data', function (data) {
+  console.log('data', data);
+});
+
+//Callback
+queue.on('drain', function (data) {
+  console.log('data', data);
+});
 ```

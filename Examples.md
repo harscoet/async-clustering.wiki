@@ -1,3 +1,4 @@
+# Queue
 ```node
 var async = require('../index'),
     queue = async.clusterQueue();

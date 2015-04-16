@@ -3,7 +3,7 @@
 | Option       | Default           | Description      |
 |--------------|-------------------|------------------|
 | cwd          |  path.join(__dirname, '..', '..', '..') | Root of queue dir |
-| dir          |  os.tmpdir()      |                  | 
+| dir          |  queue      |                  | 
 | id           |  Date.now()       |                  |
 | concurrency  |  os.cpus().length |                  |
 | clear        |  true             |                  |

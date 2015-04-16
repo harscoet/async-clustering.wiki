@@ -8,6 +8,6 @@
 | concurrency  |  os.cpus().length |                  |
 | clear        |  true             |                  |
 | reset        |  true             |                  |
-| data         |  true             | Return in callback concatenation of all returned data |
-| flat         |  false            |                  |
+| data         |  true             | Return in callback concatenation of all returned data, format : Array(Array1, Array2...) |
+| flat         |  false            | Format of data in callback is a simple Array |
 | extraSpaces  | false             |                  |

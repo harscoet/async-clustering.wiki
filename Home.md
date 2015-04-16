@@ -2,7 +2,7 @@
 
 | Option       | Default           | Description      |
 |--------------|-------------------|------------------|
-| cws          |  path.join(__dirname, '..', '..', '..') | Root of queue dir |
+| cwd          |  path.join(__dirname, '..', '..', '..') | Root of queue dir |
 | dir          |  os.tmpdir()      |                  | 
 | id           |  Date.now()       |                  |
 | concurrency  |  os.cpus().length |                  |

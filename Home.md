@@ -8,6 +8,6 @@
 | concurrency  |  os.cpus().length |                  |
 | clear        |  true             |                  |
 | reset        |  true             |                  |
-| data         |  true             |                  |
+| data         |  true             | Return concatenation of all returned data                 |
 | flat         |  false            |                  |
 | extraSpaces  | false             |                  |
